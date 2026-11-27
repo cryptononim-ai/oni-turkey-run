@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Turkey Run: Escape the Farm</title>
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #2b1d16; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .corner-btn {
+    position: fixed; z-index: 2; top: 10px; width: 44px; height: 44px;
+    font-size: 22px; line-height: 1; color: #fff8ec;
+    background: rgba(43, 29, 22, 0.6); border: 2px solid rgba(247, 178, 103, 0.7);
+    border-radius: 10px; cursor: pointer;
+  }
+  #pause-btn { right: 64px; }
+  #sound-btn { right: 10px; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Turkey Run: jump the hay, fences and oven, slide under the thrown knives, catch corn and reach the forest 1500 metres away before the farmer catches you"></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<button id="pause-btn" class="corner-btn" aria-label="Pause">⏸</button>
+<button id="sound-btn" class="corner-btn" aria-label="Turn sound on">🔇</button>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
